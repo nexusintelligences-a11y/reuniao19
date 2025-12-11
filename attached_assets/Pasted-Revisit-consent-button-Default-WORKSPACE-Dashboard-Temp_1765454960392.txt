@@ -1,0 +1,275 @@
+Revisit consent button
+
+
+
+
+
+
+
+
+
+Default
+
+WORKSPACE
+
+Dashboard
+Templates
+
+
+Rooms
+Sessions
+Insights
+Events Inspector
+Developer
+Collapse
+Hide Sidebar
+
+Docs
+
+Talk to Sales
+
+Support
+
+
+ni
+
+Recent Rooms
+
+View all
+
+
+Create Room
+instantanea-1765392348543
+
+6939bfddcf722808c0612b01
+
+VC-gentle-darkness-370360
+
+Live
+
+Join
+
+instantanea-1765391542133
+
+6939bcb7cf722808c0612807
+
+VC-gentle-darkness-370360
+
+Live
+
+Join
+
+instantanea-1765390549867
+
+6939b8d7cd12050d560f2622
+
+VC-gentle-darkness-370360
+
+Live
+
+Join
+
+instantanea-1765389618071
+
+6939b533cd12050d560f2208
+
+VC-gentle-darkness-370360
+
+Live
+
+Join
+
+reuniao-1765389400173
+
+6939b4596f228a8f74d19298
+
+VC-gentle-darkness-370360
+
+Live
+
+Join
+
+Templates
+
+
+Create Template
+VC-gentle-darkness-370360
+
+DEFAULT
+
+nexus-videoconf-1805.app.100ms.live
+
+Created 1d ago
+
+Configure
+
+Quick Links
+
+Get started by accessing the following resources
+
+Prebuilt
+
+NEW!
+
+Say hello to no-code. Customize and build your UI without leaving the dashboard
+
+Learn more
+
+Fundamentals
+
+Learn the core fundamentals and architecture before getting started.
+
+Learn Fundamentals
+
+Get Started
+
+We've curated guides and examples to help you code up a working app using 100ms SDK
+
+Browse Examples
+
+Usage Overview
+
+Updated 1h ago
+
+December 2025
+Capabilities
+
+Total Minutes
+
+Free Minutes Left
+
+Real-Time Conferencing
+
+Video Conferencing
+
+Audio-Only Conferencing
+
+SIP Audio Dial-in and Dial-out
+
+
+10
+
+3
+
+0
+
+
+
+9.987 left/10.000
+
+100 left/100
+
+Interactive Live Streaming
+
+Viewer
+
+Encoding
+
+Encoding (HD)
+
+
+0
+
+0
+
+0
+
+
+10.000 left/10.000
+
+1.000 left/1.000
+
+(No free mins)
+
+Recording
+
+SFU Recording
+
+Browser Recording
+
+HLS Recording
+
+Recording (HD)
+
+SFU Recording
+
+Browser Recording
+
+HLS Recording
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+300 left/300
+
+
+
+
+(No free mins)
+
+
+
+
+External Streaming (RTMP)
+
+External Streaming (RTMP - HD)
+
+0
+
+0
+
+300 left/300
+
+(No free mins)
+
+Transcription
+
+Closed Captions (CC) for Conferencing
+
+Live Transcription (HLS)
+
+Post Call Transcription
+
+AI-Generated Summary
+
+
+0
+
+0
+
+0
+
+0
+
+
+300 left/300
+
+300 left/300
+
+300 left/300
+
+300 left/300
+
+Plugins
+
+Noise Cancellation
+
+
+0
+
+
+300 left/300
+
